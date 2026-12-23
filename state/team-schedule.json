@@ -1,7 +1,7 @@
 {
   "name": "Warriors 18UAA",
   "url": "webcal://ical-cdn.teamsnap.com/team_schedule/ed2ea8c0-4e36-433f-aa21-f7f0557d86b4.ics",
-  "updatedAt": "2026-12-02T11:23:51.955Z",
+  "updatedAt": "2026-12-23T19:22:33.019Z",
   "events": {
     "10621788-368980308": {
       "sig": "18UAA (2008/2009) - Gym|7235 Haley Industrial Drive Nolensville, TN 37135|2026-08-05T00:30:06.000Z|2026-08-05T01:30:06.000Z|Location: Nolensville Ice Arena\n There will be a brief players meeting upstairs in the video room @ 7:30pm. Please be on time !!\n\nMake sure players have the appropriate workout attire:\n\nRunning shoes\nShorts/sweat pants\n\nFlip flops, crocs and I forgot are not acceptable.  (Arrival Time:  7:30 PM (Central Time (US & Canada)))||",
@@ -404,9 +404,9 @@
       "when": "Thu, Dec 17, 2026, 7:45 PM CST"
     },
     "10621788-368980503": {
-      "sig": "18UAA (2008/2009) - Gym|7235 Haley Industrial Drive Nolensville, TN 37135|2027-01-01T01:45:11.000Z|2027-01-01T02:45:11.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  7:45 PM (Central Time (US & Canada)))||",
+      "sig": "18UAA (2008/2009) - Gym|7235 Haley Industrial Drive Nolensville, TN 37135|2026-12-31T18:45:11.000Z|2026-12-31T19:45:11.000Z|Location: Nolensville Ice Arena\n   (Arrival Time: 12:45 PM (Central Time (US & Canada)))||",
       "summary": "18UAA (2008/2009) - Gym",
-      "when": "Thu, Dec 31, 2026, 7:45 PM CST"
+      "when": "Thu, Dec 31, 2026, 12:45 PM CST"
     },
     "10621788-368980504": {
       "sig": "18UAA (2008/2009) - Gym|7235 Haley Industrial Drive Nolensville, TN 37135|2027-01-08T01:45:11.000Z|2027-01-08T02:45:11.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  7:45 PM (Central Time (US & Canada)))||",
@@ -549,9 +549,9 @@
       "when": "Thu, Dec 17, 2026, 9:00 PM CST"
     },
     "10621788-368980568": {
-      "sig": "18UAA (2008/2009) - Ice|7235 Haley Industrial Drive Nolensville, TN 37135|2027-01-01T03:00:17.000Z|2027-01-01T04:00:17.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  9:00 PM (Central Time (US & Canada)))||",
+      "sig": "18UAA (2008/2009) - Ice|7235 Haley Industrial Drive Nolensville, TN 37135|2026-12-31T19:45:17.000Z|2026-12-31T20:45:17.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  1:45 PM (Central Time (US & Canada)))||",
       "summary": "18UAA (2008/2009) - Ice",
-      "when": "Thu, Dec 31, 2026, 9:00 PM CST"
+      "when": "Thu, Dec 31, 2026, 1:45 PM CST"
     },
     "10621788-368980569": {
       "sig": "18UAA (2008/2009) - Ice|7235 Haley Industrial Drive Nolensville, TN 37135|2027-01-08T03:00:17.000Z|2027-01-08T04:00:17.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  9:00 PM (Central Time (US & Canada)))||",
@@ -597,31 +597,6 @@
       "sig": "18UAA (2008/2009) - Ice|7235 Haley Industrial Drive Nolensville, TN 37135|2027-03-05T03:00:17.000Z|2027-03-05T04:00:17.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  9:00 PM (Central Time (US & Canada)))||",
       "summary": "18UAA (2008/2009) - Ice",
       "when": "Thu, Mar 4, 2027, 9:00 PM CST"
-    },
-    "10621788-369102366": {
-      "sig": "18UAA (2008/2009) vs Extra Attacker|222 25th Ave N\nNashville TN 37203\nUnited States|2026-06-20T21:10:09.000Z|2026-06-20T21:10:09.000Z|Location: Centennial Sportsplex - Rink A\n   (Arrival Time:  2:55 PM (Central Time (US & Canada)))||",
-      "summary": "18UAA (2008/2009) vs Extra Attacker",
-      "when": "Sat, Jun 20, 2026, 4:10 PM CDT"
-    },
-    "10621788-369102450": {
-      "sig": "18UAA (2008/2009) vs Flyers Alumni|7638B Hwy 70 S\nNashville TN 37221\nUnited States|2026-06-21T01:40:47.000Z|2026-06-21T01:40:47.000Z|Location: Ford Ice Center - Rink 2\n   (Arrival Time:  7:25 PM (Central Time (US & Canada)))||",
-      "summary": "18UAA (2008/2009) vs Flyers Alumni",
-      "when": "Sat, Jun 20, 2026, 8:40 PM CDT"
-    },
-    "10621788-369102532": {
-      "sig": "18UAA (2008/2009) at E+Rose Hockey Club|5264 Hickory Hollow Pkwy\nAntioch TN 37013\nUnited States|2026-06-21T17:10:34.000Z|2026-06-21T17:10:34.000Z|Location: Ford Ice Center - South Rink\n   (Arrival Time: 10:55 AM (Central Time (US & Canada)))||",
-      "summary": "18UAA (2008/2009) at E+Rose Hockey Club",
-      "when": "Sun, Jun 21, 2026, 12:10 PM CDT"
-    },
-    "10621788-369150531": {
-      "sig": "18UAA (2008/2009) - Pre Tournament Practice|7235 Haley Industrial Drive Nolensville, TN 37135|2026-06-15T01:15:49.000Z|2026-06-15T02:15:49.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  8:15 PM (Central Time (US & Canada)))||",
-      "summary": "18UAA (2008/2009) - Pre Tournament Practice",
-      "when": "Sun, Jun 14, 2026, 8:15 PM CDT"
-    },
-    "10621788-369394880": {
-      "sig": "18UAA (2008/2009) vs Extra Attacker|5264 Hickory Hollow Pkwy\nAntioch TN 37013\nUnited States|2026-06-22T00:00:06.000Z|2026-06-22T00:00:06.000Z|Location: Ford Ice Center - North rink\n   (Arrival Time:  5:45 PM (Central Time (US & Canada)))||",
-      "summary": "18UAA (2008/2009) vs Extra Attacker",
-      "when": "Sun, Jun 21, 2026, 7:00 PM CDT"
     },
     "10621788-370206547": {
       "sig": "18UAA (2008/2009) vs Team Kentucky|7235 Haley Industrial Drive Nolensville, TN 37135|2026-08-30T17:45:44.000Z|2026-08-30T17:45:44.000Z|Location: Nolensville Ice Arena\n   (Arrival Time: 11:30 AM (Central Time (US & Canada)))||",
@@ -862,6 +837,11 @@
       "sig": "18UAA (2008/2009) vs Hamburg Hawks|5264 Hickory Hollow Pkwy\nAntioch TN 37013\nUnited States|2026-11-15T16:30:51.000Z|2026-11-15T16:30:51.000Z|Location: Ford Ice Center - South rink\n   (Arrival Time:  9:15 AM (Central Time (US & Canada)))||",
       "summary": "18UAA (2008/2009) vs Hamburg Hawks",
       "when": "Sun, Nov 15, 2026, 10:30 AM CST"
+    },
+    "10621788-377181995": {
+      "sig": "18UAA (2008/2009) - Practice|7235 Haley Industrial Drive Nolensville, TN 37135|2026-12-07T02:15:47.000Z|2026-12-07T02:15:47.000Z|Location: Nolensville Ice Arena\n   (Arrival Time:  8:15 PM (Central Time (US & Canada)))||",
+      "summary": "18UAA (2008/2009) - Practice",
+      "when": "Sun, Dec 6, 2026, 8:15 PM CST"
     }
   }
 }
